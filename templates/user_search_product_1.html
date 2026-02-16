@@ -1,0 +1,196 @@
+<!--
+Author: W3layouts
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<!--fonts-->
+		<link href='http://fonts.googleapis.com/css?family=Fredericka+the+Great' rel='stylesheet' type='text/css'>
+		<link href='http://fonts.googleapis.com/css?family=Lato:100,300,400,700,900,100italic,300italic,400italic,700italic,900italic' rel='stylesheet' type='text/css'>
+	<!--//fonts-->
+	<style>
+	{% include 'css/bootstrap.css' %}
+	{% include 'css/style.css' %}
+	</style>
+			<link href="css/bootstrap.css" rel="stylesheet">
+			<link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
+	<!-- for-mobile-apps -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="keywords" content="Music World Responsive web template, Bootstrap Web Templates, Flat Web Templates, Andriod Compatible web template, 
+		Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, SonyErricsson, Motorola web design" />
+		<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+	<!-- //for-mobile-apps -->	
+	<!-- js -->
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+	<!-- js -->
+	<!-- start-smoth-scrolling -->
+		<script type="text/javascript" src="js/move-top.js"></script>
+		<script type="text/javascript" src="js/easing.js"></script>
+		<script type="text/javascript">
+			jQuery(document).ready(function($) {
+				$(".scroll").click(function(event){		
+					event.preventDefault();
+					$('html,body').animate({scrollTop:$(this.hash).offset().top},1000);
+				});
+			});
+		</script>
+	<!-- start-smoth-scrolling -->
+</head>
+<body>
+<!-- header -->
+<div class="header">
+	<div class="container">
+		<div class="header-left">
+			<a href="#">Caffeine Dreams</a>
+		</div>
+		<div class="navigation">
+			<nav class="navbar navbar-default">
+					<div class="navbar-header">
+						  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+							<span class="sr-only">Toggle navigation</span>
+							<span class="icon-bar"> </span>
+							<span class="icon-bar"> </span>
+							<span class="icon-bar"> </span>
+						  </button>
+					</div>
+					<div class="collapse navbar-collapse nav-wil" id="bs-example-navbar-collapse-1">
+						  <ul class="nav navbar-nav">
+							<li class="hvr-bounce-to-bottom "><a href="/user_home">HOME <span class="sr-only">(current)</span></a></li>
+							<li class="hvr-bounce-to-bottom active"><a href="/user_search_product">SEARCH PRODUCT</a></li>
+							<li class="hvr-bounce-to-bottom"><a href="/user_booking">BOOKING</a></li>
+
+							<li class="hvr-bounce-to-bottom"><a href="/user_rating">RATING</a></li>
+							<li class="hvr-bounce-to-bottom"><a href="/">LOGOUT</a></li>
+						  </ul>
+						<div class="clearfix"> </div>
+					</div><!-- /.navbar-collapse -->
+			</nav>
+		</div>
+		<div class="clearfix"></div>
+	</div>
+</div>
+<!-- //header -->
+<!-- banner -->
+<div class="banner page-head">
+</div>
+<!-- //banner -->
+<!--start-about-->
+ 
+<!--start-team-->
+ 
+<!--//team-->
+<!--start-camps-->
+<div class="camps">
+  <div class="container">
+		<h3 class="tittle mid">SEARCH PRODUCT </h3>
+	 
+	    <form name="form1" method="post" action="/user_search_product_2">
+	      <p>&nbsp;</p>
+	      <table width="325" height="392" border="0" align="center">
+            <tr>
+              <td colspan="2"><div align="center"><img src="../static/upload/{{ items[0][7] }}" width="100" height="100"></div></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>Product Name </td>
+              <td>{{ items[0][2] }}</td>
+            </tr>
+            <tr>
+              <td>Category </td>
+              <td>{{ items[0][3] }}</td>
+            </tr>
+            <tr>
+              <td>Price</td>
+              <td>{{ items[0][4] }}
+                
+                <input name="price" type="hidden" id="price" value="{{   items[0][4]   }}">
+             </td>
+            </tr>
+            <tr>
+              <td>Quantity</td>
+              <td> 
+                <input name="quantity" min="1" type="number" id="quantity" required="" onChange="myFunction()">              </td>
+            </tr>
+            <tr>
+              <td>Total</td>
+              <td><input name="total" type="text" id="total" required="" readonly=""></td>
+            </tr>
+            <tr>
+              <td>Card No </td>
+              <td><input name="card" type="number" id="card" maxlength="16" required=""></td>
+            </tr>
+            <tr>
+              <td>Cvv</td>
+              <td><input name="cvv" type="number" id="cvv" maxlength="3" required=""></td>
+            </tr>
+            <tr>
+              <td>Ex-Date</td>
+              <td><input name="ex_date" type="date" id="ex_date" required=""></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td> 
+                <input type="submit" class="button" name="Submit" value="Buy Order">
+              </td>
+            </tr>
+          </table>
+		   <script>
+	function myFunction()
+	 {
+	 var x = document.getElementById("quantity").value;
+	 
+	 var x1 = document.getElementById("price").value;
+	 
+	 
+	 var z=x*x1;
+	 document.getElementById("total").value=z;
+	 }
+	 </script>
+          <p>&nbsp;</p>
+           
+          <p>&nbsp;</p>
+          <p>&nbsp;</p>
+	    </form>
+  </div>
+</div>
+<!-- footer -->
+ 
+<!-- //footer -->
+<!-- copy -->
+<div class="copy-right">
+	<div class="container">
+		<p> &copy; All Rights Reserved | Design by  <a href="#"> Admin</a></p>
+	</div>
+</div>
+<!-- copy -->
+<!-- smooth scrolling -->
+	<script type="text/javascript">
+		$(document).ready(function() {
+		/*
+			var defaults = {
+			containerID: 'toTop', // fading element id
+			containerHoverID: 'toTopHover', // fading element hover id
+			scrollSpeed: 1200,
+			easingType: 'linear' 
+			};
+		*/								
+		$().UItoTop({ easingType: 'easeOutQuart' });
+		});
+	</script>
+	<a href="#" id="toTop" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
+<!-- //smooth scrolling -->
+
+
+<!-- for bootstrap working -->
+		<script src="js/bootstrap.js"></script>
+<!-- //for bootstrap working -->
+</body>
+</html>

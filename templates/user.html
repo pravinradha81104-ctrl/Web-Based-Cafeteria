@@ -1,0 +1,148 @@
+<!--
+Author: W3layouts
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<!--fonts-->
+		<link href='http://fonts.googleapis.com/css?family=Fredericka+the+Great' rel='stylesheet' type='text/css'>
+		<link href='http://fonts.googleapis.com/css?family=Lato:100,300,400,700,900,100italic,300italic,400italic,700italic,900italic' rel='stylesheet' type='text/css'>
+	<!--//fonts-->
+	<style>
+	{% include 'css/bootstrap.css' %}
+	{% include 'css/style.css' %}
+	</style>
+			<link href="css/bootstrap.css" rel="stylesheet">
+			<link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
+	<!-- for-mobile-apps -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="keywords" content="Music World Responsive web template, Bootstrap Web Templates, Flat Web Templates, Andriod Compatible web template, 
+		Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, SonyErricsson, Motorola web design" />
+		<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+	<!-- //for-mobile-apps -->	
+	<!-- js -->
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+	<!-- js -->
+	<!-- start-smoth-scrolling -->
+		<script type="text/javascript" src="js/move-top.js"></script>
+		<script type="text/javascript" src="js/easing.js"></script>
+		<script type="text/javascript">
+			jQuery(document).ready(function($) {
+				$(".scroll").click(function(event){		
+					event.preventDefault();
+					$('html,body').animate({scrollTop:$(this.hash).offset().top},1000);
+				});
+			});
+		</script>
+	<!-- start-smoth-scrolling -->
+</head>
+<body>
+<!-- header -->
+<div class="header">
+	<div class="container">
+		<div class="header-left">
+			<a href="#">Caffeine Dreams</a>
+		</div>
+		<div class="navigation">
+			<nav class="navbar navbar-default">
+					<div class="navbar-header">
+						  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+							<span class="sr-only">Toggle navigation</span>
+							<span class="icon-bar"> </span>
+							<span class="icon-bar"> </span>
+							<span class="icon-bar"> </span>
+						  </button>
+					</div>
+					<div class="collapse navbar-collapse nav-wil" id="bs-example-navbar-collapse-1">
+						  <ul class="nav navbar-nav">
+							<li class="hvr-bounce-to-bottom"><a href="/">HOME <span class="sr-only">(current)</span></a></li>
+							<li class="hvr-bounce-to-bottom "><a href="/admin">ADMIN</a></li>
+							<li class="hvr-bounce-to-bottom "><a href="/coffee_shop">COFFEE SHOP</a></li>
+
+							<li class="hvr-bounce-to-bottom active"><a href="/user">USER</a></li>
+						  </ul>
+						<div class="clearfix"> </div>
+					</div><!-- /.navbar-collapse -->
+			</nav>
+		</div>
+		<div class="clearfix"></div>
+	</div>
+</div>
+<!-- //header -->
+<!-- banner -->
+<div class="banner page-head">
+</div>
+<!-- //banner -->
+<!--start-about-->
+ 
+<!--start-team-->
+ 
+<!--//team-->
+<!--start-camps-->
+<div class="camps">
+  <div class="container">
+		<h3 class="tittle mid">USER   LOGIN</h3>
+	 
+	    <form name="form1" method="post" action="/user">
+	      <table width="253" height="141" border="0" align="center">
+            <tr>
+              <td>Username</td>
+              <td> 
+                <input name="username" type="text" id="username" required="">              </td>
+            </tr>
+            <tr>
+              <td>Password</td>
+              <td><input name="password" type="password" id="password" required=""></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td><label>
+                <input type="submit" class="button" name="Submit" value="Login">
+              </label></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td><a href="/user_register">Create a New Account</a></td>
+            </tr>
+          </table>
+    </form>
+    </div>
+</div>
+<!-- footer -->
+ 
+<!-- //footer -->
+<!-- copy -->
+<div class="copy-right">
+	<div class="container">
+		<p> &copy; All Rights Reserved | Design by  <a href="#"> Admin</a></p>
+	</div>
+</div>
+<!-- copy -->
+<!-- smooth scrolling -->
+	<script type="text/javascript">
+		$(document).ready(function() {
+		/*
+			var defaults = {
+			containerID: 'toTop', // fading element id
+			containerHoverID: 'toTopHover', // fading element hover id
+			scrollSpeed: 1200,
+			easingType: 'linear' 
+			};
+		*/								
+		$().UItoTop({ easingType: 'easeOutQuart' });
+		});
+	</script>
+	<a href="#" id="toTop" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
+<!-- //smooth scrolling -->
+
+
+<!-- for bootstrap working -->
+		<script src="js/bootstrap.js"></script>
+<!-- //for bootstrap working -->
+</body>
+</html>
